@@ -4,7 +4,7 @@ import os
 
 RECIPE = """Velvet Mocha Hour — a vanilla-coffee simmer pot
 
-Ingredients: 8 g lightly crushed coffee beans, 1 split vanilla pod — near 4:1 roast to cream, so neither wins; 1 strip orange peel (2 cm, pith off); 1 pinch fine salt; 700 ml cold water.
+Ingredients: 8 g lightly crushed coffee beans, 1 split vanilla pod — near 4:1 roast to cream, so neither wins; 1 strip orange peel (2 cm, pith off); 1 pinch (0.5 g) fine salt; 700 ml cold water.
 
 1. Crack each bean once under a knife: the roast breathes, the bean stays whole.
 2. Scrape in half the pod's seeds, pod and all.
